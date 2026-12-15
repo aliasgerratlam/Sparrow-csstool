@@ -14,7 +14,7 @@ export function CtaSection() {
         <div className="relative flex flex-col items-center overflow-hidden rounded-3xl bg-lp-blue px-6 py-14 text-center shadow-[0_30px_60px_-24px_rgba(37,99,235,0.7)] lg:px-16 lg:py-[88px] lg:shadow-[0_40px_80px_-30px_rgba(37,99,235,0.7)]">
           <div className="absolute -bottom-[110px] -left-20 size-[260px] rounded-full bg-white/[0.12] lg:-bottom-[120px] lg:size-[360px]" />
           <div className="absolute -top-20 -right-[60px] size-[200px] rounded-full bg-[rgba(147,197,253,0.35)] lg:-top-[100px] lg:size-[300px] lg:blur-[10px]" />
-          <div className="lp-glass lp-bob absolute top-16 left-24 hidden rounded-xl border border-white/35 bg-white/[0.18] px-3 py-2 text-white [--r:-10deg] lg:block">
+          <div className="backdrop-blur-[22px] backdrop-saturate-170 lp-bob absolute top-16 left-24 hidden rounded-xl border border-white/35 bg-white/[0.18] px-3 py-2 text-white [--r:-10deg] lg:block">
             <span className="lp-mono text-[13px]">padding: 24px;</span>
           </div>
           <Pin
@@ -43,7 +43,7 @@ export function CtaSection() {
               href={extensionStoreUrl('firefox')}
               target="_blank"
               rel="noopener noreferrer"
-              className="lp-btn lp-glass flex h-[52px] items-center justify-center rounded-full border border-white/45 bg-white/[0.16] px-[26px] text-base font-medium text-white hover:bg-white/25"
+              className="lp-btn backdrop-blur-[22px] backdrop-saturate-170 flex h-[52px] items-center justify-center rounded-full border border-white/45 bg-white/[0.16] px-[26px] text-base font-medium text-white hover:bg-white/25"
             >
               Add to Firefox
             </a>

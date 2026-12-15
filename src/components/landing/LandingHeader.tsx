@@ -100,7 +100,7 @@ export function LandingHeader() {
       <nav
         aria-label="Primary"
         className={cn(
-          'lp-glass mx-auto flex h-14 max-w-[1200px] items-center justify-between rounded-full border border-white/85 pr-1.5 pl-3.5 shadow-[0_8px_28px_-12px_rgba(37,99,235,0.3)] transition-colors duration-300 lg:h-16 lg:pr-3 lg:pl-5',
+          'backdrop-saturate-170 backdrop-blur-[22px] mx-auto flex h-14 max-w-[1200px] items-center justify-between rounded-full border border-white/85 pr-1.5 pl-3.5 shadow-[0_8px_28px_-12px_rgba(37,99,235,0.3)] transition-colors duration-300 lg:h-16 lg:pr-3 lg:pl-5',
           scrolled ? 'bg-white/75' : 'bg-white/60 lg:bg-white/55',
         )}
       >
@@ -165,7 +165,7 @@ export function LandingHeader() {
       <div
         id="landing-mobile-menu"
         className={cn(
-          'lp-glass mx-auto mt-2 max-w-[1200px] origin-top overflow-hidden rounded-2xl border border-white/95 bg-white/85 shadow-[0_24px_48px_-16px_rgba(30,64,175,0.35)] transition-[opacity,translate,scale] duration-200 lg:hidden',
+          'backdrop-blur-[22px] backdrop-saturate-170 mx-auto mt-2 max-w-[1200px] origin-top overflow-hidden rounded-2xl border border-white/95 bg-white/85 shadow-[0_24px_48px_-16px_rgba(30,64,175,0.35)] transition-[opacity,translate,scale] duration-200 lg:hidden',
           open
             ? 'translate-y-0 scale-100 opacity-100'
             : 'pointer-events-none -translate-y-2 scale-95 opacity-0',

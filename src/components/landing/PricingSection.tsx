@@ -142,7 +142,7 @@ export function PricingSection() {
         <div
           role="group"
           aria-label="Billing period"
-          className="lp-glass mt-6 flex rounded-full border border-white/90 bg-white/65 p-1 shadow-[0_8px_24px_-12px_rgba(30,64,175,0.3)] lg:mt-8"
+          className="backdrop-blur-[22px] backdrop-saturate-170 mt-6 flex rounded-full border border-white/90 bg-white/65 p-1 shadow-[0_8px_24px_-12px_rgba(30,64,175,0.3)] lg:mt-8"
         >
           {(['monthly', 'yearly'] as const).map((period) => (
             <button
