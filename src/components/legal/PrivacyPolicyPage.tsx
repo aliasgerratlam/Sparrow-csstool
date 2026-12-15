@@ -1,5 +1,5 @@
 import { Seo } from '@/components/seo/Seo'
-import { LegalPage, LegalSection, LegalList } from './LegalPage'
+import { LegalPage, LegalSection, LegalList, LegalLink } from './LegalPage'
 
 const CONTACT_EMAIL = 'hello@trysparrowcss.com'
 const UPDATED = 'July 18, 2026'
@@ -171,12 +171,9 @@ export function PrivacyPolicyPage() {
         <p>
           If you have questions about this Privacy Policy or your data, contact us
           at{' '}
-          <a
-            href={`mailto:${CONTACT_EMAIL}`}
-            className="font-medium text-sparrow-blue underline-offset-2 hover:underline"
-          >
+          <LegalLink href={`mailto:${CONTACT_EMAIL}`}>
             {CONTACT_EMAIL}
-          </a>
+          </LegalLink>
           .
         </p>
       </LegalSection>

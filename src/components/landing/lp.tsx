@@ -28,6 +28,50 @@ export function LpContainer({
   )
 }
 
+/* ─── background glows ─── */
+
+export type Orb = {
+  /** Horizontal anchor: distance from the left or right page edge. */
+  edge: 'left' | 'right'
+  x: number
+  top: number
+  w: number
+  h?: number
+  color: string
+  opacity: number
+  blur: number
+  /** Slow drift, in seconds of negative delay; omitted = static. */
+  drift?: number
+}
+
+/** The soft blue glows the glass surfaces blur over. Absolutely positioned:
+ *  place inside a `relative overflow-x-clip` page root. */
+export function Orbs({ orbs, className }: { orbs: Orb[]; className: string }) {
+  return (
+    <div
+      aria-hidden
+      className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`}
+    >
+      {orbs.map((o, i) => (
+        <div
+          key={i}
+          className={o.drift === undefined ? 'absolute rounded-full' : 'lp-drift absolute rounded-full'}
+          style={{
+            [o.edge]: o.x,
+            top: o.top,
+            width: o.w,
+            height: o.h ?? o.w,
+            background: o.color,
+            opacity: o.opacity,
+            filter: `blur(${o.blur}px)`,
+            animationDelay: o.drift ? `-${o.drift}s` : undefined,
+          }}
+        />
+      ))}
+    </div>
+  )
+}
+
 /** Stacked (sub-lg) section bodies cap at a readable column on tablets. */
 export const STACK = 'mx-auto w-full max-w-[640px] lg:max-w-none'
 

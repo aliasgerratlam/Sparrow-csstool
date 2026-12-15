@@ -7,24 +7,10 @@ import { PricingSection } from './PricingSection'
 import { FaqSection } from './FaqSection'
 import { CtaSection } from './CtaSection'
 import { LandingFooter } from './LandingFooter'
+import { Orbs, type Orb } from './lp'
 
-type Orb = {
-  /** Horizontal anchor: distance from the left or right page edge. */
-  edge: 'left' | 'right'
-  x: number
-  top: number
-  w: number
-  h?: number
-  color: string
-  opacity: number
-  blur: number
-  /** Slow drift, in seconds of negative delay; omitted = static. */
-  drift?: number
-}
-
-/* The soft blue glows the glass surfaces blur over. Desktop and phone sets are
-   laid out separately (the design places them by page height), the first three
-   on each drift slowly. */
+/* Desktop and phone glow sets are laid out separately (the design places them
+   by page height); the first three on each drift slowly. */
 const DESKTOP_ORBS: Orb[] = [
   { edge: 'left', x: -160, top: -120, w: 640, color: '#2563eb', opacity: 0.22, blur: 120, drift: 0 },
   { edge: 'right', x: -200, top: 260, w: 700, color: '#60a5fa', opacity: 0.3, blur: 130, drift: 6 },
@@ -46,32 +32,6 @@ const MOBILE_ORBS: Orb[] = [
   { edge: 'left', x: -160, top: 6800, w: 420, color: '#60a5fa', opacity: 0.26, blur: 90 },
   { edge: 'right', x: -140, top: 7900, w: 400, color: '#a5b4fc', opacity: 0.3, blur: 90 },
 ]
-
-function Orbs({ orbs, className }: { orbs: Orb[]; className: string }) {
-  return (
-    <div
-      aria-hidden
-      className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`}
-    >
-      {orbs.map((o, i) => (
-        <div
-          key={i}
-          className={o.drift === undefined ? 'absolute rounded-full' : 'lp-drift absolute rounded-full'}
-          style={{
-            [o.edge]: o.x,
-            top: o.top,
-            width: o.w,
-            height: o.h ?? o.w,
-            background: o.color,
-            opacity: o.opacity,
-            filter: `blur(${o.blur}px)`,
-            animationDelay: o.drift ? `-${o.drift}s` : undefined,
-          }}
-        />
-      ))}
-    </div>
-  )
-}
 
 /* Sparrow marketing landing page — the Claude Design "Sparrow website
    redesign" (desktop + mobile boards). This is the app's index ("/"); the
