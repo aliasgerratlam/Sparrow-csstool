@@ -104,7 +104,7 @@ export function FaqSection() {
                 <div
                   key={item.q}
                   className={cn(
-                    'lp-glass rounded-xl border border-white/90 shadow-[0_6px_20px_-12px_rgba(30,64,175,0.3)] transition-colors duration-150',
+                    'backdrop-blur-[22px] backdrop-saturate-170 rounded-xl border border-white/90 shadow-[0_6px_20px_-12px_rgba(30,64,175,0.3)] transition-colors duration-150',
                     isOpen ? 'bg-white/80' : 'bg-white/55',
                   )}
                 >

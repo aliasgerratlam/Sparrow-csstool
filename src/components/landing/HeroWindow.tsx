@@ -97,7 +97,7 @@ function FloatChip({
   return (
     <div
       className={cn(
-        'lp-glass absolute z-[3] flex items-center gap-2.5 rounded-xl border border-white/90 bg-white/70 px-3.5 py-2.5 shadow-[0_16px_36px_-12px_rgba(37,99,235,0.35)]',
+        'backdrop-blur-[22px] backdrop-saturate-170 absolute z-[3] flex items-center gap-2.5 rounded-xl border border-white/90 bg-white/70 px-3.5 py-2.5 shadow-[0_16px_36px_-12px_rgba(37,99,235,0.35)]',
         className,
       )}
     >
@@ -130,7 +130,7 @@ export function DesktopWindow({ tool, onPick }: WindowProps) {
         <span className="text-[13px] text-lp-text">Pin #3 resolved by client</span>
       </FloatChip>
 
-      <div className="lp-glass absolute inset-0 flex flex-col overflow-hidden rounded-[20px] border border-white/85 bg-white/45 shadow-[0_40px_80px_-30px_rgba(30,64,175,0.45)]">
+      <div className="backdrop-blur-[22px] backdrop-saturate-170 absolute inset-0 flex flex-col overflow-hidden rounded-[20px] border border-white/85 bg-white/45 shadow-[0_40px_80px_-30px_rgba(30,64,175,0.45)]">
         {/* window bar */}
         <div className="flex h-12 items-center gap-4 border-b border-white/70 bg-white/40 px-[18px]">
           <Dots size={12} />
@@ -207,7 +207,7 @@ export function DesktopWindow({ tool, onPick }: WindowProps) {
             </div>
 
             {/* client comment */}
-            <div className="lp-glass lp-bob2 absolute top-[262px] left-[452px] z-[4] w-[230px] rounded-xl border border-white/95 bg-white/85 p-3.5 shadow-[0_16px_40px_-12px_rgba(9,9,11,0.25)]">
+            <div className="backdrop-blur-[22px] backdrop-saturate-170 lp-bob2 absolute top-[262px] left-[452px] z-[4] w-[230px] rounded-xl border border-white/95 bg-white/85 p-3.5 shadow-[0_16px_40px_-12px_rgba(9,9,11,0.25)]">
               <div className="flex items-center gap-2">
                 <span className="flex size-6 items-center justify-center rounded-full bg-[#bfdbfe] text-[11px] font-semibold text-[#1e40af]">
                   JM
@@ -240,7 +240,7 @@ export function DesktopWindow({ tool, onPick }: WindowProps) {
           </div>
 
           {/* Sparrow panel */}
-          <div className="lp-glass m-4 flex w-[380px] overflow-hidden rounded-2xl border border-white/95 bg-white/[0.72] shadow-[0_20px_50px_-20px_rgba(30,64,175,0.4)]">
+          <div className="backdrop-blur-[22px] backdrop-saturate-170 m-4 flex w-[380px] overflow-hidden rounded-2xl border border-white/95 bg-white/[0.72] shadow-[0_20px_50px_-20px_rgba(30,64,175,0.4)]">
             <ToolButtons
               tool={tool}
               onPick={onPick}
@@ -326,7 +326,7 @@ export function CompactWindow({ tool, onPick }: WindowProps) {
         <span className="lp-mono text-[11px]">#2563eb</span>
       </FloatChip>
 
-      <div className="lp-glass overflow-hidden rounded-[18px] border border-white/90 bg-white/50 shadow-[0_30px_60px_-24px_rgba(30,64,175,0.45)]">
+      <div className="backdrop-blur-[22px] backdrop-saturate-170 overflow-hidden rounded-[18px] border border-white/90 bg-white/50 shadow-[0_30px_60px_-24px_rgba(30,64,175,0.45)]">
         <div className="flex h-[38px] items-center gap-2.5 border-b border-white/70 bg-white/40 px-3">
           <Dots size={9} />
           <div className="lp-mono flex h-[22px] grow items-center justify-center rounded-full bg-white/75 text-[10px] text-lp-muted">
@@ -384,7 +384,7 @@ export function CompactWindow({ tool, onPick }: WindowProps) {
           </div>
         </div>
 
-        <div className="lp-glass mx-3 mb-3 rounded-[14px] border border-white/95 bg-white/80 p-2 shadow-[0_16px_36px_-16px_rgba(30,64,175,0.4)]">
+        <div className="backdrop-blur-[22px] backdrop-saturate-170 mx-3 mb-3 rounded-[14px] border border-white/95 bg-white/80 p-2 shadow-[0_16px_36px_-16px_rgba(30,64,175,0.4)]">
           <ToolButtons
             tool={tool}
             onPick={onPick}

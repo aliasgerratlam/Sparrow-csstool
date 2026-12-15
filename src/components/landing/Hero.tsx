@@ -36,7 +36,7 @@ export function Hero() {
             href={PRODUCT_HUNT_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="lp-glass lp-rise lp-d1 inline-flex items-center gap-2 rounded-full border border-white/90 bg-white/65 py-[5px] pr-3 pl-[5px] text-xs font-medium text-lp-text shadow-[0_4px_16px_-8px_rgba(37,99,235,0.3)] lg:gap-2.5 lg:py-1.5 lg:pr-3.5 lg:pl-1.5 lg:text-[13px]"
+            className="backdrop-blur-[22px] backdrop-saturate-170 lp-rise lp-d1 inline-flex items-center gap-2 rounded-full border border-white/90 bg-white/65 py-[5px] pr-3 pl-[5px] text-xs font-medium text-lp-text shadow-[0_4px_16px_-8px_rgba(37,99,235,0.3)] lg:gap-2.5 lg:py-1.5 lg:pr-3.5 lg:pl-1.5 lg:text-[13px]"
           >
             <span className="rounded-full bg-lp-blue px-[9px] py-[3px] text-[11px] text-white lg:px-2.5 lg:text-xs">
               New
@@ -105,7 +105,7 @@ export function Hero() {
             <button
               type="button"
               onClick={toggle}
-              className="scanner-demo-toggle lp-btn lp-glass hidden h-[52px] items-center justify-center gap-2.5 rounded-full border border-white/90 bg-white/65 px-6 text-base font-medium text-lp-ink shadow-[0_8px_24px_-12px_rgba(9,9,11,0.2)] hover:bg-white/90 lg:flex"
+              className="scanner-demo-toggle lp-btn backdrop-blur-[22px] backdrop-saturate-170 hidden h-[52px] items-center justify-center gap-2.5 rounded-full border border-white/90 bg-white/65 px-6 text-base font-medium text-lp-ink shadow-[0_8px_24px_-12px_rgba(9,9,11,0.2)] hover:bg-white/90 lg:flex"
             >
               <Icon name="play" size={18} />
               {isActive ? 'Stop demo' : 'Try the live demo'}
@@ -147,7 +147,7 @@ export function Hero() {
                 )}
                 <span
                   className={
-                    'lp-glass rounded-full border border-white/90 bg-white/65 px-3.5 py-[7px] text-lp-text lg:px-4 lg:py-2 ' +
+                    'backdrop-blur-[22px] backdrop-saturate-170 rounded-full border border-white/90 bg-white/65 px-3.5 py-[7px] text-lp-text lg:px-4 lg:py-2 ' +
                     ('mono' in chip
                       ? 'lp-mono text-xs lg:text-[13px]'
                       : 'text-[13px] font-medium')
